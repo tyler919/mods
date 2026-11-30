@@ -93,12 +93,11 @@ can show in the world and build against: a redstone switch and a sound box. Hold
 inventory to open its page. Worlds and settings from 1.0.1 load as they are.
 
 **Planned: 1.1**
-- A Portable Radio
 - AAC and HLS stations, so a lot more stations play
-- A Forge version
+- Ogg Opus and FLAC stations
 
 **Ideas**
-- Ogg Opus and FLAC stations
+- A Forge version
 
 ## Atomic Generation
 
