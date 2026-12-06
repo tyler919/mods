@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: November 28, 2026_
+_Last updated: December 5, 2026_
 
 ---
 
@@ -92,7 +92,7 @@ distance and walls change the sound, and a "no sound?" checklist. Two small buil
 can show in the world and build against: a redstone switch and a sound box. Hold G over a Radio Works block in your
 inventory to open its page. Worlds and settings from 1.0.1 load as they are.
 
-**Planned: 1.1**
+**Being built: 1.1.0**
 - AAC and HLS stations, so a lot more stations play
 - Ogg Opus and FLAC stations
 
