@@ -95,6 +95,8 @@ inventory to open its page. Worlds and settings from 1.0.1 load as they are.
 **Being built: 1.1.0**
 - AAC and HLS stations, so a lot more stations play
 - Ogg Opus and FLAC stations
+- New console screens: filters for format, Live on-air stations, an iHeartRadio tag, country, state, language, genre
+  and quality; the Music Library gets its own Artist and Album filters, and song covers from your resource pack
 
 **Ideas**
 - A Forge version
