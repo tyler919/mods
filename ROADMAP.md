@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 5, 2026_
+_Last updated: December 7, 2026_
 
 ---
 
@@ -85,18 +85,12 @@ any Colossal Apiary item to open its page. The book's numbers are read from the 
 
 ## Radio Works
 
-**Out now: 1.0.2** (NeoForge 1.21.1; needs DecayPlay's Guidebooks). New in 1.0.2: an in-game guidebook, the Radio
-Works Guide. You get it the first time you join a world. It walks you through the mod step by step: your first radio,
-every block, playing a station, pasting a stream link, the music library and adding your own songs, how channels,
-distance and walls change the sound, and a "no sound?" checklist. Two small builds to try, each with a hologram you
-can show in the world and build against: a redstone switch and a sound box. Hold G over a Radio Works block in your
-inventory to open its page. Worlds and settings from 1.0.1 load as they are.
-
-**Being built: 1.1.0**
-- AAC and HLS stations, so a lot more stations play
-- Ogg Opus and FLAC stations
-- New console screens: filters for format, Live on-air stations, an iHeartRadio tag, country, state, language, genre
-  and quality; the Music Library gets its own Artist and Album filters, and song covers from your resource pack
+**Out now: 1.1.0** (NeoForge 1.21.1; needs DecayPlay's Guidebooks). New in 1.1.0: many more stations play: AAC
+(including HE-AAC, so iHeartRadio stations work), HLS streams (.m3u8 links), Ogg Opus and FLAC. New console screens:
+filters on the left for format, Live on-air stations, iHeartRadio, favourites, quality, country, state, language and
+genre, plus sorting. The Music Library gets its own artist and album filters, a search, and song covers. Speakers stay
+in step (no more echo after you walk away and come back) and fade in and out. You can give a pasted stream link a
+name. Worlds, consoles, speakers, favourites and settings from 1.0.2 load as they are.
 
 **Ideas**
 - A Forge version
