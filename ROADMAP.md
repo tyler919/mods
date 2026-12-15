@@ -116,8 +116,13 @@ quests" (now 19 chapters), and JEI pages for the ports and the floppy. Worlds fr
 
 ## DecayPlay's Guidebooks
 
-**Out now: 1.0.0** (NeoForge 1.21.1, NeoForge 21.1.200 or newer, on both client and server; JEI is optional). The
-first release of the guidebook library for DecayPlay's mods: one separate mod that the CurseForge app installs for you.
+**Out now: 1.0.1** (NeoForge 1.21.1, NeoForge 21.1.200 or newer, on both client and server; JEI is optional). New in
+1.0.1: the guide key (G) and the hologram keys (R, [ ], Backspace) no longer clash with other mods' keys. Holding an
+item, G stands back when another mod uses G; over an item in your inventory or JEI it still opens its page. The hologram
+keys only work while you place or look at a ghost build, and [ and ] no longer pick the last placed ghost when you
+aren't looking at one. Books made for 1.0.0 work unchanged.
+
+Since 1.0.0: the first release of the guidebook library for DecayPlay's mods: one separate mod that the CurseForge app installs for you.
 On its own it adds nothing; each mod brings its own book. **Guided pages:** what you need with a live count from your
 inventory, numbered steps that tick themselves off, done when, if it doesn't work, and "What do I do next?" on the first
 page. Search, bookmarks, back and forward; the book remembers your page. Pictures, and 3D views of blocks, items, mobs
