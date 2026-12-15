@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 7, 2026_
+_Last updated: December 15, 2026_
 
 ---
 
@@ -130,6 +130,18 @@ item to open its page. Each mod's book is given on first join and has a cheap re
 - Show in world also checks which way a block faces. Today the hologram checks which block you placed, not its
   direction, so a furnace or a controller put in facing the wrong way still counts as right. Where a build needs a
   block to face a certain way, the hologram will check that too.
+
+## Unknown Heroes
+
+**Out now: 0.01** (NeoForge 1.21.1, on both client and server; an alpha; needs DecayPlay's Guidebooks 1.0.1 or newer,
+playerAnimator and GeckoLib). The first release: pick a class, learn its skills, and work your way up to Legendary
+weapons. Four classes to start with (Warrior, Mage, Archer and Assassin); each splits into two paths at level 20 and
+three more at level 35, for 36 classes in all. 76 animated skills, any four on your keys. 130 new weapons: 24 types in
+five grades, plus starter staffs and daggers, and each of the 24 Legendaries has its own power. 1,785 weapon upgrades;
+your level with a weapon type stays when you switch to a better weapon. Subclasses from level 15: find a scroll while
+exploring and mix in a second class. Five stats and 40 perks. A stamina bar and a dodge roll. An in-game guidebook with
+a "What do I do next?" chapter that walks you to your first Legendary (hold G over an item to open its page). Parties of
+up to five; skills and class weapons only hurt another player when you both have PvP on.
 
 ## Peak Demand
 
