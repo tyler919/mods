@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 15, 2026_
+_Last updated: December 18, 2026_
 
 ---
 
@@ -31,6 +31,9 @@ in world sets a see-through ghost of the build down in your world to build into:
 red, and a list says what's still missing. Hold G over any Colossal Quarry item to open its page. It replaces the
 hold-W guides (Ponder), so Ponder and Flywheel are no longer inside the mod and the file is smaller. Worlds and
 configs from 2.1, 2.0 and 1.x carry over.
+
+**Being built: 2.2.2**: a simpler Controller screen with Start, Stop and Fill, a bigger buffer and bigger tanks you can
+read at a glance, and filling the hole back in fixed.
 
 **Planned: 3.0, the full rig**
 - Bigger rigs: the Heavy Rig (7×7×7) and the Colossal Rig (9×9×9)
