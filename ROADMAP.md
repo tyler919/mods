@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 18, 2026_
+_Last updated: December 19, 2026_
 
 ---
 
@@ -119,11 +119,15 @@ quests" (now 19 chapters), and JEI pages for the ports and the floppy. Worlds fr
 
 ## DecayPlay's Guidebooks
 
-**Out now: 1.0.1** (NeoForge 1.21.1, NeoForge 21.1.200 or newer, on both client and server; JEI is optional). New in
-1.0.1: the guide key (G) and the hologram keys (R, [ ], Backspace) no longer clash with other mods' keys. Holding an
-item, G stands back when another mod uses G; over an item in your inventory or JEI it still opens its page. The hologram
-keys only work while you place or look at a ghost build, and [ and ] no longer pick the last placed ghost when you
-aren't looking at one. Books made for 1.0.0 work unchanged.
+**Out now: 1.0.2** (NeoForge 1.21.1, NeoForge 21.1.200 or newer, on both client and server; JEI is optional). New in
+1.0.2: "What do I do next?" on the book's first page, and the ticks in chapter lists, bookmarks and search, now follow
+what you've done right away. Before, a step you had already done only ticked once you opened its page. Books made for
+1.0.0 and 1.0.1 work unchanged.
+
+Since 1.0.1: the guide key (G) and the hologram keys (R, [ ], Backspace) no longer clash with other mods' keys. Holding
+an item, G stands back when another mod uses G; over an item in your inventory or JEI it still opens its page. The
+hologram keys only work while you place or look at a ghost build, and [ and ] no longer pick the last placed ghost when
+you aren't looking at one.
 
 Since 1.0.0: the first release of the guidebook library for DecayPlay's mods: one separate mod that the CurseForge app installs for you.
 On its own it adds nothing; each mod brings its own book. **Guided pages:** what you need with a live count from your
