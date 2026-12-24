@@ -17,7 +17,7 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 19, 2026_
+_Last updated: December 24, 2026_
 
 ---
 
@@ -154,6 +154,10 @@ Wildbound's weapons count as our weapon types; with Better Combat installed, our
 weapon upgrades open extra skill keys (H, Y, N and U). New skill effects and a "fewer effects" setting. Party leaders can
 remove players. Still in 0.01 and kept: 36 classes, 76 skills, 130 weapons up to Legendary, subclasses, stats and perks,
 the dodge roll, the guidebook and parties of up to five.
+
+**Being built: 0.03**
+- **Unknown Heroes 0.03.** A huge ruined castle buried deep underground, found from a ruin on the surface: many floors
+  to fight through, rooms to explore, loot and spawners.
 
 ## Peak Demand
 
