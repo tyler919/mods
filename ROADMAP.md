@@ -17,23 +17,20 @@ existing one a 👍. I look at the 👍 counts when I pick what goes in the next
 
 **Want a ping when a mod updates?** Join [DecayPlay's Workshop on Discord](https://discord.gg/y6z5GpgBcr).
 
-_Last updated: December 24, 2026_
+_Last updated: December 25, 2026_
 
 ---
 
 ## Colossal Quarry
 
-**Out now: 2.2.0** (NeoForge, 1.21.1; the Forge file stays on 1.2.0; needs DecayPlay's Guidebooks). New in 2.2.0: an
-in-game guidebook, the Colossal Quarry Handbook. You get it the first time you join a world. 36 pages in 6 chapters:
-Start here takes you from the first casing to the first hole one step at a time, and every build and machine has a
-guided page with what you need, numbered steps with a 3D view of the build, "Done when" and "If it doesn't work". Show
-in world sets a see-through ghost of the build down in your world to build into: right blocks vanish, wrong ones glow
-red, and a list says what's still missing. Hold G over any Colossal Quarry item to open its page. It replaces the
-hold-W guides (Ponder), so Ponder and Flywheel are no longer inside the mod and the file is smaller. Worlds and
-configs from 2.1, 2.0 and 1.x carry over.
-
-**Being built: 2.2.2**: a simpler Controller screen with Start, Stop and Fill, a bigger buffer and bigger tanks you can
-read at a glance, and filling the hole back in fixed.
+**Out now: 2.2.2** (NeoForge, 1.21.1; the Forge file stays on 1.2.0; needs DecayPlay's Guidebooks). New in 2.2.2:
+Start, Stop and Fill buttons on the Controller. Fill fills the hole back with no upgrade, any time something has been
+dug, even in the middle of a dig. A new, simpler Controller screen in three tabs (Quarry, Storage, Settings) with a
+plain-words status line and a stats panel. The item buffer holds 108 slots (was 27) and the tanks 256 buckets each
+(was 64), each showing what comes in and goes out. The Ore Sieve always puts rock back where each ore was. Fixed: Fill
+remembers the ground heights in the world and works again after digging deeper; a finished rig no longer digs out what
+you built in its hole when its chunk loads. The Fill-back Upgrade is no longer needed. Worlds and configs from 2.2.0,
+2.1, 2.0 and 1.x carry over.
 
 **Planned: 3.0, the full rig**
 - Bigger rigs: the Heavy Rig (7×7×7) and the Colossal Rig (9×9×9)
